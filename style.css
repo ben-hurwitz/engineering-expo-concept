@@ -168,7 +168,7 @@ header{
 .expo-themed-image{
     width: 100%;
     height: 100vh;
-    margin-top: -150px;
+    margin-top: -200px;
     background-image: url(expo-web-theme.png);
     background-position: center;
     background-repeat: no-repeat;
