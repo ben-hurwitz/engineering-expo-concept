@@ -1,0 +1,190 @@
+body{
+    background-color: black;
+    height: 200vh;
+    overflow-x: hidden;
+}
+
+div{
+    font-family: "Mona Sans";
+    color: white;
+}
+
+header{
+    position: absolute;
+    display: flex;
+    width: 100%;
+    z-index: 1000;
+    font-size: 20px;
+    height: 60px;
+    align-items: center;
+    font-weight: 400;
+}
+
+.wordmark{
+    width: 20%;
+    height: 60%;
+    background-image: url(assets/webwordmarkpluslogo.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.nav-menu{
+    width: 60%;
+    display: flex;
+    gap: 5%;
+    justify-content: center;
+    text-align: center;
+}
+.contact{
+    width: 20%;
+    text-align: end;
+    padding-right: 40px;
+}
+.hero-section{
+    height: 90vh;
+    width: 101vw;
+    transform: translate(-8px,-8px);
+    background-image: url(assets/expoheroimage.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.hero-left{
+    font-size: 9vw;
+    line-height: 100%;
+    font-weight: 550;
+    padding: 30px;
+}
+
+.hero-right{
+    font-size: 100px;
+    padding-right: 100px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+}
+
+.expo-info{
+    height: 80vh;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.welcome{
+    justify-self: left;
+    color: #FFF;
+    text-align: center;
+    font-family: "Mona Sans";
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 552;
+    line-height: 98%; /* 49px */
+}
+
+.about-expo{
+    color: #FFF;
+    font-family: "Mona Sans";
+    font-size: 1.5vw;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 98%; /* 24.5px */
+}
+
+.about-buttons{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+}
+
+.learn-more{
+    width: 14vw;
+    background-color: #FFF;
+    border: 3px solid #fff;
+    border-radius: 100px;
+    height: 2.5vw;
+
+    color: #000;
+    font-family: "Mona Sans";
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 552;
+    line-height: 2.5vw;
+}
+.expo-2026-button{
+    width: 14vw;
+    border: 3px solid #fff;
+    border-radius: 100px;
+    height: 2.5vw;
+
+    color: #FFF;
+    font-family: "Mona Sans";
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 552;
+    line-height: 2.5vw;
+}
+
+.info-bottom-top{
+    display: flex;
+    justify-content: space-between;
+}
+
+.theme-title{
+    color: #FFF;
+    font-family: "Mona Sans";
+    font-size: 75px;
+    font-style: normal;
+    font-weight: 746;
+    line-height: 98%; /* 73.5px */
+}
+
+.view-guide{
+    color: #FFF;
+    font-family: "Mona Sans";
+    font-size: 75px;
+    font-style: normal;
+    font-weight: 552;
+    line-height: 98%; /* 73.5px */
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+}
+
+.expo-gif{
+    width: 100%;
+    height: 20vh;
+    background-image: url(assets/expo-gif.gif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 101%;
+}
+
+.expo-themed-image{
+    width: 100%;
+    height: 100vh;
+    margin-top: -250px;
+    background-image: url(assets/expo-web-theme.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.footer-top{
+    align-items: end;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0;
+    margin-bottom: -40px;
+}
+
+.footer-bottom{
+    font-size: 9.1vw;
+    font-weight: 552;
+}
